@@ -1,0 +1,14 @@
+function buildTower() 
+{
+    while (language == ONE && ambition == SKY_HIGH) {
+        stack.push(brick);
+        height++;
+    }
+
+    if (height > acceptable_pride_threshold) {
+        splitLanguages();
+        scatterHumans();
+    }
+
+    return "Let us make a name for ourselves";
+}
